@@ -1,0 +1,10 @@
+{
+  "name": "vertex-studio-pro",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "spdlog",
+    "nlohmann-json",
+    "assimp",
+    "onnxruntime"
+  ]
+}
